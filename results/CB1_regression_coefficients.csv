@@ -1,0 +1,15 @@
+Model,Predictor,Coefficient
+M0_Seasonality,Intercept,5.953499576182066
+M0_Seasonality,sin_doy,-1.9441697714030883
+M0_Seasonality,cos_doy,-0.6580351201052257
+M1_SST,Intercept,2.3728292834174147
+M1_SST,SST_C,0.514056675414555
+M2_SST_Seasonality,Intercept,2.110407897815179
+M2_SST_Seasonality,SST_C,0.5539145548028911
+M2_SST_Seasonality,sin_doy,-0.489868827566264
+M2_SST_Seasonality,cos_doy,0.7390119823708657
+M3_SST_Seasonality_Lag,Intercept,1.3513813563267538
+M3_SST_Seasonality_Lag,SST_C,0.321717816033001
+M3_SST_Seasonality_Lag,sin_doy,0.08060121483763796
+M3_SST_Seasonality_Lag,cos_doy,0.5614257391858783
+M3_SST_Seasonality_Lag,SST_lag,0.3419983939772029
